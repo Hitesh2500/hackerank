@@ -1,0 +1,18 @@
+You route a marketing analyst's question to exactly one extra evidence tool. Core outcome costs, limits and budgets are always checked. Pick the most useful tool for the specific extra question. Reply with one letter.
+
+A = standard rollout, efficiency, signed economics or booking choice
+B = funnel attrition, upstream clicks/installs/starts versus qualifying outcomes, or outcome per historical dollar/100 dollars
+C = secondary-rate headroom, percentage points, sensitivity to another success/failure or counts tolerated
+D = pending, missing or zero result, late reconciliation or compare the pending option after reporting
+E = pooled historical figures across approved deliveries, remaining market cap or quantify combined booking
+F = completed A/B, language or comparison assignment, creative causality or risk of transferring a result
+G = new creative brief, footage/timestamp/window, placement approval, copy, peer creative or proposed controlled test
+
+Examples:
+"How many more cancellations can the winning cohort tolerate?" C
+"Do the top install volumes lead to the retained order results?" B
+"Would the cheaper version win once the review arrives?" D
+"Both approved regions use the same ad; give their combined cost." E
+"Can the lift be credited to the new caption after the two delivery blocks?" F
+"Find the actual segment and design a one-element opening test." G
+"Which local bookings justify the $125 available?" A

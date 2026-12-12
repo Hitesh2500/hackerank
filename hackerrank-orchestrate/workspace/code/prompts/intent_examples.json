@@ -1,0 +1,44 @@
+{
+  "rollout": [
+    "Which ads should we buy in the eligible regions given the current budget and the protection limit?",
+    "Which placement should get the next dollars after considering current approved spend and operating capacity?",
+    "Use the signed contribution values, incentive and reservation price to decide which full booking pays for itself.",
+    "Use the available room in each approved market where delivery-level results support it."
+  ],
+  "funnel": [
+    "The dashboard counts starts, clicks or installs. Compare those with settled paid orders and explain which row supports the buyer.",
+    "Calculate how many qualifying outcomes each selected placement generated per hundred dollars of observed spend.",
+    "What fraction of observed order starts converted to delivered orders in each scope?",
+    "Find the install leader in each market and compare completed qualifying outcomes against initial activity."
+  ],
+  "threshold": [
+    "How many more rejected orders can the selected cohort tolerate under the cap? Stress-test one additional event in the same cohort.",
+    "What percentage point gap separates the best volume from the secondary limit?",
+    "The measured verification rate is exactly on the floor. Would one fewer verified result still qualify?",
+    "Translate the reviewed no-show counts into attendance rates."
+  ],
+  "reporting": [
+    "What data is unsettled, and will the report publish after the decision deadline?",
+    "If the pending candidate clears the protection limit once results settle, would its confirmed cost be better?",
+    "The report has a measured zero for one cohort and a blank for another. How do the reporting states affect approval?",
+    "Use the latest signed reconciliation when the dashboard counted ineligible or duplicate results."
+  ],
+  "portfolio": [
+    "Build one historical cost per outcome for the funded ad using both approved deliveries.",
+    "Give the combined historical qualifying count for the booked ads and the secondary rate across matching review cohorts.",
+    "Which placement has unused cap or could expand if finance releases another dollar?",
+    "Find the combined historical result, break it down by market and reconcile the available balance."
+  ],
+  "comparison": [
+    "Use the completed A/B comparison and tell the team whether the reported creative lift can be attributed to the edit.",
+    "Review the two delivery blocks behind the reported caption lift. Did the audience and placement match?",
+    "The account credits a single creative edit for the improvement. What can we claim and where could we repeat it?",
+    "Check the ad copy language and audience language, compare both arms and decide whether to transfer the result."
+  ],
+  "creative": [
+    "Which portion of the actual video played and what does the signed creative clearance require? Cite a timestamp.",
+    "Propose a controlled A/B test and check whether the minimum spend per arm and the review deadline are feasible.",
+    "Read the wording and image detail, write a new scene, headline and call to action and isolate the change in a future test.",
+    "Use the peer ad as inspiration, cite the exact offer or creative detail and explain whether it is a usable benchmark."
+  ]
+}
